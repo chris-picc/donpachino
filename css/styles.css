@@ -1,0 +1,174 @@
+@font-face {
+    font-family: 'BebasNeue';
+    src: url('../fonts/BebasNeue.otf') format('opentype');
+}
+
+@font-face {
+    font-family: 'MarkPro-Black';
+    src: url('../fonts/MarkPro-Black.otf') format('opentype');
+    font-weight: 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'MarkPro';
+    src: url('../fonts/MarkPro.otf') format('opentype');
+}
+
+@font-face {
+    font-family: 'DejaVuSansCondensed';
+    src: url('../fonts/DejaVuSansCondensed.ttf') format('opentype');
+    font-weight: 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'MadeynSans-Regular';
+    src: url('../fonts/MadeynSans-Regular.ttf') format('opentype');
+    font-style: normal;
+}
+
+
+
+.oben,
+.top,
+#buttons {
+    position: relative;
+    z-index: 1;
+}
+
+/* Schwarzer Balken oben */
+.oben {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: bold;
+    background: black;
+    height: 5rem;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1.25rem;
+}
+
+/* Logo-Bereich mittig im Header */
+.top {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: auto 0;
+	/* margin-top: 0 !important; */
+    /* padding-top: 2rem; */
+}
+
+
+
+/* Logo-Bereich im Header */
+.top img {
+    display: block;
+    margin: 0 auto;
+    /* Das Bild ist maximal 400px breit, passt sich aber automatisch an, 
+       sobald der Bildschirm schmaler wird */
+    width: 100%;
+    max-width: 400px; 
+    height: auto;
+}
+
+/* Verfeinerung für den Bereich unter 900px */
+@media (max-width: 900px) {
+    .top img {
+        /* Nutzt 45% der Breite, was bei 900px genau 405px entspricht. 
+           Dadurch entsteht kein visueller Sprung mehr. */
+        width: 45%;
+        min-width: 200px; /* Stabilität auf kleinen Geräten */
+    }
+}
+
+/* NEU: Zusätzliche Verkleinerung unter 410px */
+@media (max-width: 410px) {
+    .top img {
+        /* Reduziert die Breite auf 40%, um Symmetrie zu wahren */
+        width: 40%;
+        min-width: 150px; /* Erlaubt dem Logo, kleiner zu werden */
+    }
+}
+
+.menu {
+    display: flex;
+    justify-content: center; 
+}
+
+.speis_a {
+    font-family: "Rouge Script", cursive; 
+    font-size: clamp(2rem, 8vw, 3rem); /* Skaliert zwischen 32px und 48px */
+    font-weight: bold; 
+    color: red;
+    margin-top: 1.25rem;
+}
+
+
+
+#infos {
+    display: flex;
+    flex-direction: row; 
+    justify-content: center; 
+    padding: 2.5rem 0;
+    position: relative;
+    max-width: 75rem;
+    margin: 0 auto;
+}	
+
+#infos > div {
+    flex: 1;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.375rem; /* 22px */
+    color: black;
+    font-family: "Oswald", sans-serif;
+}
+
+#infos .icon {
+    display: block;
+    margin: 0 auto 0.5rem auto;
+    font-size: 2.25rem; /* 36px */
+}
+
+.icon-addr, .icon-time, .icon-phone { color: #f4c400; }
+
+#infos > div > aside {
+    font-weight: 400;
+    font-size: 1.25rem; /* 20px */
+    color: #5d5d5d;
+    margin-top: 0.625rem;
+}
+
+/* Trennlinien */
+#infos::before, #infos::after {
+    content: "";
+    position: absolute;
+    left: 2.5rem;
+    right: 2.5rem;
+    height: 2px;
+    background: #dedede;
+}
+#infos::before { top: 0; }
+#infos::after { bottom: 0; }
+
+/* Responsive Optimierung unter 768px */
+@media (max-width: 768px) {
+    #infos {
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    #infos > div {
+        width: 100%;
+        border-right: none !important; /* Entfernt die Trennlinien aus dem HTML */
+    }
+
+    #infos::before, #infos::after {
+        left: 1rem;
+        right: 1rem;
+    }
+}

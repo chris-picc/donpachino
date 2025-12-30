@@ -1,0 +1,152 @@
+/* Das Hintergrund-Design (Overlay) */
+.modal {
+  display: none; 
+  position: fixed; 
+  z-index: 9999; /* Sehr hoch, damit es über allem liegt */
+  left: 0; 
+  top: 0;
+  width: 100%; 
+  height: 100%;
+  background-color: rgba(0,0,0,0.8); /* Etwas dunkler für besseren Fokus */
+}
+
+/* Das eigentliche Fenster */
+.modal-content {
+  background-color: #fcf6e5; /* Helles Gold/Creme als Basis */
+  background-blend-mode: normal;    
+  margin: 10% auto;
+  padding: 30px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 450px;
+  position: relative;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+  
+  /* WICHTIG: Hier erzwingen wir dunkle Schriftfarbe */
+  color: #333333 !important; 
+  text-align: left;
+  font-family: 'Sofia Sans', sans-serif;
+  font-size: 18px;
+}
+
+/* Überschrift im Pop-up */
+.modal-content h2 {
+  color: #16324F !important; /* Passend zu deinem Blau */
+  margin-top: 0;
+  
+  display: inline-block;
+  border-bottom: 2px solid #a89324; /* Goldene Linie wie im Logo */
+  
+  margin-left: 15px; 
+  margin-right: 25px; 
+  padding-left: 0; 
+  padding-right: 0;
+  
+  padding-bottom: 10px;
+  /* padding-left: 15px; */
+  
+  font-weight: 700;
+}
+
+/* Text-Absätze im Pop-up */
+.modal-content p {
+  color: #333333 !important;
+  line-height: 1.6;
+  margin: 15px 0;
+}
+
+/* Schließen-Button (X) */
+.close {
+  position: absolute;
+  right: 20px;
+  top: 15px;
+  font-size: 34px;
+  font-weight: bold;
+  color: #999;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.close:hover {
+  color: #be123c; /* Wird rot beim Drüberfahren */
+}
+
+
+/* NUR für das Datenschutz-Fenster (breiter) */
+.modal-content.modal-lg {
+    max-width: 850px; /* Hier die gewünschte Breite für den langen Text */
+    margin: 5% auto;  /* Etwas höher sitzen lassen */
+}
+
+/* Erlaubt das Scrollen innerhalb des Datenschutz-Pop-ups */
+.modal-body {
+    max-height: 65vh; /* Begrenzt die Höhe, damit das Fenster nicht zu lang wird */
+    overflow-y: auto; /* Aktiviert das Scrollen */
+    padding-right: 15px;
+    color: #333333 !important;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.modal-body h3 {
+    margin-top: 25px;
+    font-size: 18px;
+    color: #16324F !important;
+    border-bottom: 1px solid rgba(168, 147, 36, 0.3);
+}
+
+.modal-body ul {
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+
+
+
+
+.cookie-banner {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: 600px;
+    background: #fcf6e5; /* Dein helles Gold */
+    border: 2px solid #a89324;
+    border-radius: 12px;
+    padding: 20px;
+    z-index: 10001;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    display: none; /* Wird per JS angezeigt */
+}
+
+.cookie-content p {
+    color: #16324F !important;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.cookie-buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+}
+
+.btn-accept, .btn-reject {
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    border: none;
+}
+
+.btn-accept {
+    background: #16324F;
+    color: white;
+}
+
+.btn-reject {
+    background: transparent;
+    border: 1px solid #16324F;
+    color: #16324F;
+}

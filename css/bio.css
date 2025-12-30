@@ -1,0 +1,65 @@
+.bio {
+    position: relative;
+    padding: 3rem 1.5rem; 
+    display: block; 
+    background: radial-gradient(
+        circle at top left,
+        #ffffff 0%,
+        #f1f1f1 60%,
+        #e4e4e4 100%
+    );
+}
+
+.bio_text {
+    background-color: #fafafa;
+    padding: 1.5rem; 
+	padding-left: 2.2rem;
+	padding-right: 2.2rem;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.18);
+}
+
+.display-title {
+    font-family: 'Rouge Script', cursive;
+    font-size: clamp(2.5rem, 10vw, 3.4375rem); 
+    color: #a89324;
+    text-shadow: 0px 2px 4px rgba(0, 0, 0, 0.35);
+    line-height: 1.3;
+}
+
+.sub-title {
+    font-family: 'MarkPro-Black', sans-serif;
+    font-size: clamp(1.3rem, 6vw, 2.1875rem); 
+    color: #16324F;
+    text-transform: uppercase;
+    text-shadow: 0px 2px 4px rgba(0, 0, 0, 0.35);
+    margin-bottom: 1.5rem;
+}
+
+.bio-p {
+    font-family: 'Sofia Sans', sans-serif;
+    font-weight: 300;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.bio_rechts {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2rem; 
+	padding-left: 0 !important;
+}
+
+.bio_rechts img:first-child {
+    max-width: 100%;
+    height: auto;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.18);
+    border-radius: 7px;
+}
+
+.signature {
+    width: clamp(150px, 40vw, 200px); 
+    margin-top: 1.25rem;
+    height: auto;
+}

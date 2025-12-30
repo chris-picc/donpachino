@@ -1,0 +1,140 @@
+/* Styling für die Speisekarten-Navigation */
+.menu-section {
+    background-color: #ffffff;
+    font-family: 'MadeynSans-Regular', sans-serif;
+    padding-top: 1.25rem;
+    padding-bottom: 2rem;
+}
+
+/* Erzeugt den Umbruch nach PANUOZZO auf Desktop */
+.flex-break {
+    flex-basis: 100% !important;
+    height: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+/* Sicherstellen, dass die Tabs umbrechen dürfen */
+.nav-tabs {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0;
+    border: none;
+}
+
+.nav-tabs .nav-item {
+    flex: 0 0 25% !important; 
+    text-align: center;
+}
+
+/* Mobile Anpassung für die Tabs */
+@media (max-width: 768px) {
+    .nav-tabs .nav-item {
+        flex: 0 0 50% !important; /* Auf Handys 2 Tabs pro Reihe */
+    }
+    
+    .nav-tabs .nav-link {
+        font-size: 1.1rem !important; /* Kleinere Schrift für Mobile */
+        padding: 10px 5px !important;
+    }
+}
+
+.nav-tabs .nav-link {
+    width: 100%;
+    color: #87CEEB;
+    border: none !important;
+    font-weight: 700;
+    font-size: clamp(1.1rem, 2.5vw, 1.5rem); /* Dynamische Größe */
+    letter-spacing: 1px;
+    padding: 0.9rem 0.6rem;
+    background: none !important;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.nav-tabs .nav-link:hover {
+    color: #16a4c9;
+}
+
+.nav-tabs .nav-link.active {
+    color: #2098c9 !important;
+    position: relative;
+}
+
+/* Die Linie unter dem aktiven Tab */
+.nav-tabs .nav-link.active::after {
+    content: "";
+    position: absolute;
+    bottom: 5px;
+    left: 20%;
+    right: 20%;
+    height: 4px;
+    background-color: #87CEEB;
+}
+
+/* Container für die Speisekarte */
+.menu {
+    height: auto !important; 
+    min-height: 30rem;
+    padding-bottom: 3rem;
+}
+
+.menu-container {
+    max-width: 900px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.menu-item {
+    margin-bottom: 1.5rem;
+}
+
+.menu-item-header {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: nowrap;
+}
+
+.menu-item-name {
+    font-family: 'MadeynSans-Regular', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 0;
+    font-size: clamp(0.9rem, 2vw, 1.1rem);
+}
+
+.menu-item-dots {
+    flex-grow: 1;
+    margin: 0 10px;
+    border-bottom: 2px dotted #7EC8E3;
+    position: relative;
+    top: -4px;
+}
+
+.menu-item-price {
+    font-weight: bold;
+    white-space: nowrap;
+    font-size: clamp(0.9rem, 2vw, 1.1rem);
+}
+
+.menu-item-description {
+    font-family: 'MadeynSans-Regular', sans-serif;
+    font-size: 0.85rem;
+    color: #666;
+    text-transform: uppercase;
+    text-align: left;
+    margin-top: 0.25rem;
+}
+
+/* Preisspalten für Pizza (32cm / Familie) */
+.menu-item-prices-wrapper {
+    display: flex;
+    gap: 1.25rem;
+    min-width: 100px;
+    justify-content: flex-end;
+}

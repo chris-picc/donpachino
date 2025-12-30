@@ -1,0 +1,1324 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pizzeria Don Pachino</title>
+    <meta name="description" content="Authentische Pizza, Pasta & mehr. Frisch aus dem Ofen. Online ansehen & bestellen." />
+
+    <!-- Google Fonts (optional für Ubuntu im Header) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Rouge+Script&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+	<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+	
+	
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+ 
+	
+
+    <link rel="stylesheet" href="css/styles.css" />
+		
+	<link rel="stylesheet" href="css/header.css" />	
+	<link rel="stylesheet" href="css/ort.css" />
+	<link rel="stylesheet" href="css/speisekarte.css" />
+	<link rel="stylesheet" href="css/footer.css" />	
+	
+	<link rel="stylesheet" href="css/pop.css" />	
+	<link rel="stylesheet" href="css/bio.css" />
+	<link rel="stylesheet" href="css/navbar.css" />	
+  </head>
+  
+  <body>
+
+<div id="cookieBanner" class="cookie-banner">
+    <div class="cookie-content">
+        <p>
+            <strong>Wir schätzen Ihre Privatsphäre</strong><br>
+            Wir nutzen Cookies und Dienste wie Google Maps, um Ihnen das bestmögliche Erlebnis zu bieten. 
+            Weitere Informationen finden Sie in unserer 
+            <a href="javascript:void(0)" onclick="openDSGVO()">Datenschutzerklärung</a>.
+        </p>
+        <div class="cookie-buttons">
+            <button onclick="acceptCookies()" class="btn-accept">Alle akzeptieren</button>
+            <button onclick="rejectCookies()" class="btn-reject">Nur essenzielle</button>
+        </div>
+    </div>
+</div>
+
+
+	<nav class="navbar navbar-expand-lg navbar-dark fixed-top don-pachino-nav">
+	  <div class="container">
+		<div class="navbar-brand logo-text" href="#">BUON APPETITO</div>
+		
+		<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">		
+		  <span class="navbar-toggler-icon"></span>
+		</button>
+		<div class="collapse navbar-collapse" id="navbarNav">
+		  <ul class="navbar-nav ms-auto">
+			<li class="nav-item">
+			  <a class="nav-link" href="#" style="color: white;">HOME</a>
+			</li>
+			<li class="nav-item">
+			  <a class="nav-link" href="#biogr" style="color: white;">ÜBER UNS</a>
+			</li>
+			<li class="nav-item">
+			  <a class="nav-link" href="#speisekar" style="color: white;">SPEISEKARTE</a>
+			</li>
+			<li class="nav-item">
+			  <a class="nav-link" href="#infos" style="color: white;">KONTAKT</a>
+			</li>
+			<li class="nav-item">
+			  <a class="nav-link" href="#ort" style="color: white;">LOCATION</a>
+			</li>
+		  </ul>
+		</div>
+	  </div>
+	</nav>
+
+
+    <header>
+      <!-- 3 Hintergrund-Layer -->
+      <div class="header-bg header-bg-1"></div>
+      <div class="header-bg header-bg-2"></div>
+      <div class="header-bg header-bg-3"></div>
+
+      <!-- Top (Logo, mittig im Header) -->
+      <section class="top">
+        <img src="img/logo-gr.png" alt="Logo" />
+      </section>
+
+	  
+    </header>
+
+
+    <!-- Biographie -->
+	<section class="bio py-5" id="biogr">
+	  <div class="container">
+		<div class="row align-items-center">
+		  <div class="col-lg-7 bio_text mb-4 mb-lg-0">
+			<h1 class="display-title">Don Pachino</h1>
+			<h2 class="sub-title mb-4">Die italienische Leidenschaft für gutes Essen</h2>
+			
+			<p class="bio-p">
+				Die deutsche Filiale in der hessischen Landeshauptstadt Wiesbaden ist seit November 2012 eröffnet, zwei weitere Filialen befinden sich in der Schweiz und Italien.
+				Unser "Chef" in der Filiale Wiesbaden ist seit 1992 Pizzabäcker in Salerno. Salerno gehört übrigens mit seinem mediterranen Mittelmeer zu einer der schönste Stellen Italiens!
+			</p>
+			<p class="bio-p">
+				Ein echter Holzofen veredelt unsere hochwertigen Produkte. Wir benutzen nur original italienische hochqualitive Produkte - dies schmeckt man!
+			</p>
+			<p class="bio-p font-italic">
+				Besuchen Sie uns in unserem gemütlichen Ambiente oder bestellen telefonisch!<br>
+				Wir werden Sie verzaubern!
+			</p>
+		  </div>
+		  
+		  <div class="col-lg-5 text-center bio_rechts">
+			<img src="img/pio.jpg" class="img-fluid bio-img mb-3" alt="Pio Senatore">
+			<img src="img/unterschrift.png" class="img-fluid signature" alt="Unterschrift">
+		  </div>
+		</div>
+	  </div>
+	</section>
+	
+	
+	
+	
+    <!-- Speisekarte -->
+    <section class="menu py-5" style="min-height: 500px" id="speisekar">
+
+		<div class="speis_liste">
+		
+			<section class="menu-section">
+				<div class="container text-center">
+					<h2 class="speis_a" style="margin-bottom: 2.25rem !important;">Unsere Speisekarte</h2>
+					
+					
+					<ul class="nav nav-tabs justify-content-center border-0 mb-4" id="pizzeriaTab" role="tablist">
+						<li class="nav-item" role="presentation">
+							<button class="nav-link active" id="vorspeise-tab" data-bs-toggle="tab" data-bs-target="#vorspeise-content" type="button" role="tab">VORSPEISE</button>
+						</li>
+						<li class="nav-item" role="presentation">
+							<button class="nav-link" id="pizza-tab" data-bs-toggle="tab" data-bs-target="#pizza-content" type="button" role="tab">PIZZA</button>
+						</li>
+						
+						<li class="nav-item" role="presentation">
+							<button class="nav-link" id="pinsa-tab" data-bs-toggle="tab" data-bs-target="#pinsa-content" type="button" role="tab">PINSA</button>
+						</li>
+
+						<li class="nav-item" role="presentation">
+							<button class="nav-link" id="salat-tab" data-bs-toggle="tab" data-bs-target="#salat-content" type="button" role="tab">SALAT</button>
+						</li>
+						
+						
+						<li class="flex-break d-none d-md-block"></li>
+
+						<li class="nav-item" role="presentation">
+							<button class="nav-link" id="panuozzo-tab" data-bs-toggle="tab" data-bs-target="#panuozzo-content" type="button" role="tab">PANUOZZO</button>
+						</li>
+						<li class="nav-item" role="presentation">
+							<button class="nav-link" id="pasta-tab" data-bs-toggle="tab" data-bs-target="#pasta-content" type="button" role="tab">PASTA</button>
+						</li>
+						<li class="nav-item" role="presentation">
+							<button class="nav-link" id="getraenke-tab" data-bs-toggle="tab" data-bs-target="#getraenke-content" type="button" role="tab">GETRÄNKE</button>
+						</li>
+						<li class="nav-item" role="presentation">
+							<button class="nav-link" id="dessert-tab" data-bs-toggle="tab" data-bs-target="#dessert-content" type="button" role="tab">DESSERT</button>
+						</li>
+					</ul>
+
+
+					<div class="tab-content" id="pizzeriaTabContent" style="margin-top: 20px">
+					
+						<div class="tab-pane fade show active py-4" id="vorspeise-content" role="tabpanel">
+							<div class="menu-container">
+								
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">72. Italia</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">15,00 €</span>
+									</div>
+									<div class="menu-item-description">
+										Gemüse, Salami¹, Schinken², Broccoli, Burrata/Büffelmozzarella, Tomaten
+									</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">73. Caprese</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">10,00 €</span>
+									</div>
+									<div class="menu-item-description">
+										Mozzarella, Tomaten, Basilikum, Olivenöl
+									</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">74. Scazzuopoli</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">13,00 €</span>
+									</div>
+									<div class="menu-item-description">
+										Pizzabrötchen, Cherrytomaten, Rucola, Parmesan, Olivenöl
+									</div>
+								</div>
+
+								<div class="mt-5 pt-3 border-top" style="font-size: 0.75rem; color: #888; text-align: left; line-height: 1.6;">
+									<strong>Inhaltsstoffe:</strong><br>
+									¹ mit Antioxidationsmittel und Konservierungsstoffen<br>
+									² Formfleischvorderschinken (mit Antioxidationsmittel, Phosphat, Konservierungsstoffen)<br>
+									³ geschwärzt (z. B. bei Oliven)
+								</div>
+
+							</div>
+						</div>
+
+
+
+						<div class="tab-pane fade py-4" id="pizza-content" role="tabpanel">
+							<div class="menu-container">
+								
+								<div class="d-flex justify-content-end mb-3 px-2">
+									<div style="width: 60px; text-align: right; font-size: 0.7rem; font-weight: bold; color: #7EC8E3;">32cm</div>
+									<div style="width: 80px; text-align: right; font-size: 0.7rem; font-weight: bold; color: #7EC8E3; margin-left: 0px;">35x56cm</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">1. Napoletana</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">5,00 €</span>
+											<span class="menu-item-price">12,00 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Tomatensauce, Knoblauch, Oregano</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">2. Margherita</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">7,50 €</span>
+											<span class="menu-item-price">15,00 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Tomatensauce, Mozzarella, Oregano</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">3. Salami</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">10,00 €</span>
+											<span class="menu-item-price">22,00 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Tomatensauce, Mozzarella, Salami¹</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">4. Pizza Prosciutto</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">10,00 €</span>
+											<span class="menu-item-price">22,00 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Tomatensauce, Mozzarella, Schinken²</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">5. Marinara</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">10,00 €</span>
+											<span class="menu-item-price">22,00 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Tomatensauce, Sardellen, Oliven³, Oregano</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">6. Diavola</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">10,00 €</span>
+											<span class="menu-item-price">22,00 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Tomatensauce, Mozzarella, pikante Salami¹</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">7. Schinken, Pilze</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">10,50 €</span>
+											<span class="menu-item-price">23,00 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Tomatensauce, Mozzarella, Schinken², Pilze</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">8. Salami, Pilze</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">10,50 €</span>
+											<span class="menu-item-price">23,00 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Tomatensauce, Mozzarella, Salami¹, Pilze</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">9. Capricciosa</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">12,00 €</span>
+											<span class="menu-item-price">24,50 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Tomatensauce, Mozzarella, pikante Salami¹, Schinken², Pilze, Artischocken</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">10. Siciliana</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">10,00 €</span>
+											<span class="menu-item-price">22,00 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Tomatensauce, Mozzarella, Auberginen, Parmesan</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">11. Pizza Bruschetta</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">8,00 €</span>
+											<span class="menu-item-price">18,00 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Pizzabrot, frische Tomaten, Basilikum, Knoblauch</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">12. Pugliese</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">11,00 €</span>
+											<span class="menu-item-price">24,00 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Tomatensauce, Mozzarella, Zwiebeln, Oliven³, Oregano</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">13. Regina</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">12,00 €</span>
+											<span class="menu-item-price">25,00 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Tomatensauce, Büffel-Mozzarella, Cherrytomaten, Basilikum</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">14. Vesuvio</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">13,00 €</span>
+											<span class="menu-item-price">26,00 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Tomatensauce, Büffel-Mozzarella, scharfe Salami¹, Rucola</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">15. Pizza Piena (Doppelpizza)</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">14,50 €</span>
+											<span class="menu-item-price">26,00 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Tomatensauce, Mozzarella, Salami¹, Schinken², Ricotta</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">16. Pachino</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">11,00 €</span>
+											<span class="menu-item-price">24,00 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Mozzarella, Cherrytomaten, Schinken², Parmesan</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">17. Caprese</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">10,00 €</span>
+											<span class="menu-item-price">21,00 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Mozzarella, Cherrytomaten, Oregano, Basilikum</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">18. Quattro Formaggi</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">10,50 €</span>
+											<span class="menu-item-price">23,00 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Mozzarella, Gorgonzola, Emmentaler, Parmesan</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">19. Primavera</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">12,00 €</span>
+											<span class="menu-item-price">24,50 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Mozzarella, Speck, Rucola, Parmesan</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">20. Tonno e Cipolle</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">12,00 €</span>
+											<span class="menu-item-price">26,00 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Mozzarella, Thunfisch, Zwiebeln</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">21. Estate</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">10,00 €</span>
+											<span class="menu-item-price">24,50 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Mozzarellascheiben, grüner Salat, Mais, Karotten</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">22. Mista</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">15,00 €</span>
+											<span class="menu-item-price">23,00 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Mozzarella, Salami¹, gekochter Schinken², Pilze, Peperoni</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">23. Affumicata</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">10,00 €</span>
+											<span class="menu-item-price">20,00 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Mozzarella, Bauchspeck, Provola</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">24. Tricolore</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">11,00 €</span>
+											<span class="menu-item-price">24,50 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Mozzarella, Cherrytomaten, Rucola, Parmesan</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">25. Broccoli e Salsiccia</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">12,00 €</span>
+											<span class="menu-item-price">24,50 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Mozzarella, Broccoli, Salsiccia¹</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">26. Provola e Speck</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">11,00 €</span>
+											<span class="menu-item-price">25,00 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Mozzarella, Provola, Speck, Parmesan</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">60. Frutti di Mare</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">14,00 €</span>
+											<span class="menu-item-price">24,50 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Tomatensauce, Mozzarella, Meeresfrüchte</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">61. Ortolana</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">11,00 €</span>
+											<span class="menu-item-price">22,00 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Mozzarella, Auberginen, gebackene Zucchini, Paprika</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">62. Cacio e Pepe</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">13,00 €</span>
+											<span class="menu-item-price">25,00 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Crema di Pecorino, Mozzarella, Pfeffer</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">63. Guanciata</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">12,00 €</span>
+											<span class="menu-item-price">28,00 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Mozzarella, Guanciale¹, Patate, Pecorino</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">64. Mondiale</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">13,00 €</span>
+											<span class="menu-item-price">26,00 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Mozzarella, Crema di Stracciatella, Mortadella¹, Pistazien</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">65. Mediterranea</h5>
+										<span class="menu-item-dots"></span>
+										<div class="menu-item-prices-wrapper">
+											<span class="menu-item-price">12,50 €</span>
+											<span class="menu-item-price">26,00 €</span>
+										</div>
+									</div>
+									<div class="menu-item-description">Mozzarella, rote Zwiebeln, getrocknete Tomaten, Oliven³</div>
+								</div>
+
+								<div class="mt-5 pt-3 border-top" style="font-size: 0.75rem; color: #888; text-align: left; line-height: 1.6;">
+									<strong>Inhaltsstoffe:</strong><br>
+									¹ mit Antioxidationsmittel und Konservierungsstoffen<br>
+									² Formfleischvorderschinken (mit Antioxidationsmittel, Phosphat, Konservierungsstoffen)<br>
+									³ geschwärzt (z. B. bei Oliven)
+								</div>
+								
+							</div>
+						</div>
+
+
+						<div class="tab-pane fade py-4" id="pinsa-content" role="tabpanel">
+							<div class="menu-container">
+								
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">70. Pinsa (Glutenfrei)</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">8,50 €</span>
+									</div>
+									<div class="menu-item-description">
+										Tomatensauce und Mozzarella
+									</div>
+								</div>
+
+								<div class="mt-4 p-2 text-center" style="background-color: #000; color: #fff; font-family: 'MarkPro-Black', sans-serif; text-transform: uppercase; letter-spacing: 1px; border-radius: 4px;">
+									Weitere Pinsa auf Anfrage!
+								</div>
+
+								<div class="mt-5 pt-3 border-top" style="font-size: 0.75rem; color: #888; text-align: left; line-height: 1.6;">
+									<strong>Inhaltsstoffe:</strong><br>
+									¹ mit Antioxidationsmittel und Konservierungsstoffen<br>
+									² Formfleischvorderschinken (mit Antioxidationsmittel, Phosphat, Konservierungsstoffen)<br>
+									³ geschwärzt (z. B. bei Oliven)
+								</div>
+							</div>
+						</div>
+						
+						<div class="tab-pane fade py-4" id="panuozzo-content" role="tabpanel">
+							<div class="menu-container">
+								
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">27. Pachino</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">10,00 €</span>
+									</div>
+									<div class="menu-item-description">
+										Mozzarella, Provola, Cherrytomaten, Parmesan
+									</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">28. Porcellino</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">12,00 €</span>
+									</div>
+									<div class="menu-item-description">
+										Mozzarella, Provola, Salami¹, Schinken², Champignons
+									</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">29. Caprese</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">10,00 €</span>
+									</div>
+									<div class="menu-item-description">
+										Mozzarella, Cherrytomaten, Basilikum, Oregano
+									</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">30. Ortolana</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">12,00 €</span>
+									</div>
+									<div class="menu-item-description">
+										Mozzarella, Auberginen, gebackene Zucchini, Paprika
+									</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">31. Patate e Salsiccia</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">10,00 €</span>
+									</div>
+									<div class="menu-item-description">
+										Mozzarella, Provola, Salsiccia¹, Kartoffeln
+									</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">32. Mangiafuoco</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">12,00 €</span>
+									</div>
+									<div class="menu-item-description">
+										Mozzarella, pikante Salami¹, Provola, scharfe Sauce
+									</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">33. Al Crudo</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">11,00 €</span>
+									</div>
+									<div class="menu-item-description">
+										Mozzarella, Provola, Parmaschinken, Rucola, Parmesan
+									</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">34. Ngiulina</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">12,00 €</span>
+									</div>
+									<div class="menu-item-description">
+										Mozzarella, Provola, zermahlene Salami¹, Ricotta
+									</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">35. Broccoli e Salsiccia</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">12,00 €</span>
+									</div>
+									<div class="menu-item-description">
+										Mozzarella, Provola, Salami¹, Stängelkohl (Broccoli)
+									</div>
+								</div>
+
+								<div class="mt-5 pt-3 border-top" style="font-size: 0.75rem; color: #888; text-align: left; line-height: 1.6;">
+									<strong>Inhaltsstoffe:</strong><br>
+									¹ mit Antioxidationsmittel und Konservierungsstoffen<br>
+									² Formfleischvorderschinken (mit Antioxidationsmittel, Phosphat, Konservierungsstoffen)<br>
+									³ geschwärzt (z. B. bei Oliven)
+								</div>
+							</div>
+						</div>
+						
+						
+						
+						<div class="tab-pane fade py-4" id="salat-content" role="tabpanel">
+							<div class="menu-container">
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">36. Italienischer Salat</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">9,00 €</span>
+									</div>
+									<div class="menu-item-description">Tomaten, Schinken², Zwiebeln, Oliven³, Gurken, Blattsalat</div>
+								</div>
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">37. Chefsalat</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">10,00 €</span>
+									</div>
+									<div class="menu-item-description">Tomaten, Schinken¹, Oliven³, Zwiebeln, Gurken, Käse, Ei, Blattsalat</div>
+								</div>
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">38. Gemischter Salat</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">8,00 €</span>
+									</div>
+									<div class="menu-item-description">Tomaten, Gurken, Zwiebeln, Blattsalat</div>
+								</div>
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">71. Puten Salat</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">12,00 €</span>
+									</div>
+									<div class="menu-item-description">Tomaten, Gurken, Zwiebeln, Putenstreifen, Blattsalat</div>
+								</div>
+								
+								
+								<div class="mt-5 pt-3 border-top" style="font-size: 0.75rem; color: #888; text-align: left; line-height: 1.6;">
+									<strong>Inhaltsstoffe:</strong><br>
+									¹ mit Antioxidationsmittel und Konservierungsstoffen<br>
+									² Formfleischvorderschinken (mit Antioxidationsmittel, Phosphat, Konservierungsstoffen)<br>
+									³ geschwärzt (z. B. bei Oliven)
+								</div>
+								
+							</div>
+						</div>						
+						
+						
+						
+						<div class="tab-pane fade py-4" id="pasta-content" role="tabpanel">
+							<div class="menu-container">
+								
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">39. Spaghetti Napoli</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">8,50 €</span>
+									</div>
+									<div class="menu-item-description">Tomatensoße</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">40. Spaghetti Aglio e Olio</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">8,50 €</span>
+									</div>
+									<div class="menu-item-description">Knoblauch, pikantes Olivenöl</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">41. Spaghetti al Pesto</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">10,00 €</span>
+									</div>
+									<div class="menu-item-description">Basilikum in Knoblauch-Sahnesoße</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">42. Spaghetti Carbonara</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">12,00 €</span>
+									</div>
+									<div class="menu-item-description">Schinken², Eier, Sahnesoße</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">43. Tortellini alla panna</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">10,50 €</span>
+									</div>
+									<div class="menu-item-description">Schinken², Sahnesoße</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">44. Tagliatelle funghi</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">11,00 €</span>
+									</div>
+									<div class="menu-item-description">Champignons, Sahne</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">45. Pasta Mista</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">12,50 €</span>
+									</div>
+									<div class="menu-item-description">mit Hackfleisch-Pesto-Sahnesoße</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">46. Penne Arrabbiata</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">9,50 €</span>
+									</div>
+									<div class="menu-item-description">mit pikanter Tomatensoße</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">47. Penne alla Siciliana</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">10,00 €</span>
+									</div>
+									<div class="menu-item-description">Tomatensoße, Auberginen, Mozzarella</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">48. Lasagna al Forno</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">9,50 €</span>
+									</div>
+									<div class="menu-item-description">Bolognese-Soße und Sahne mit Käse überbacken</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">49. Gnocchi al Panna</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">9,50 €</span>
+									</div>
+									<div class="menu-item-description">Sahne, Käse, Basilikum</div>
+								</div>
+
+								<div class="mt-5 pt-3 border-top" style="font-size: 0.75rem; color: #888; text-align: left; line-height: 1.6;">
+									<strong>Inhaltsstoffe:</strong><br>
+									¹ mit Antioxidationsmittel und Konservierungsstoffen<br>
+									² Formfleischvorderschinken (mit Antioxidationsmittel, Phosphat, Konservierungsstoffen)<br>
+									³ geschwärzt (z. B. bei Oliven)
+								</div>
+							</div>
+						</div>					
+						
+						
+						
+						
+						<div class="tab-pane fade py-4" id="getraenke-content" role="tabpanel">
+							<div class="menu-container">
+								
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">50. Coca Cola (0,33 l)</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">3,00 €</span>
+									</div>
+									<div class="menu-item-description">Alkoholfreies Getränk</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">51. Fanta (0,33 l)</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">3,00 €</span>
+									</div>
+									<div class="menu-item-description">Alkoholfreies Getränk</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">52. Sprite (0,33 l)</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">3,00 €</span>
+									</div>
+									<div class="menu-item-description">Alkoholfreies Getränk</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">53. Mezzo Mix (0,33 l)</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">3,00 €</span>
+									</div>
+									<div class="menu-item-description">Alkoholfreies Getränk</div>
+								</div>
+
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">54. Bitburger (0,5 l)</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">2,50 €</span>
+									</div>
+									<div class="menu-item-description">Bier</div>
+								</div>
+
+							</div>
+						</div>					
+						
+						
+						
+						<div class="tab-pane fade py-4" id="dessert-content" role="tabpanel">
+							<div class="menu-container text-center">
+								<div class="menu-item">
+									<div class="menu-item-header">
+										<h5 class="menu-item-name">75. Tiramisu</h5>
+										<span class="menu-item-dots"></span>
+										<span class="menu-item-price">4,50 €</span>
+									</div>
+									<div class="menu-item-description">Hausgemacht nach italienischer Art</div>
+								</div>
+							</div>
+						</div>
+						
+						
+						
+					</div>
+					
+				</div>
+			</section>
+		
+		
+		</div>
+
+
+
+
+
+    </section>
+
+
+    <!-- Infos -->
+	<section id="infos">
+	
+	  <div style="border-right: 2px solid #dedede;">
+		<i class="bi bi-geo-alt-fill icon icon-addr"></i>
+		<div >ADRESSE</div>
+		
+		<aside>Pizzeria Don Pachino<br>
+		Hollerbornstraße 11<br>
+		65197 Wiesbaden</aside>
+	  </div>
+
+	  <div style="border-right: 2px solid #dedede;">
+		<i class="bi bi-clock-fill icon icon-time"></i>
+		<div>ÖFFNUNGSZEITEN</div>
+		
+		<aside>17:00 – 22:00 Uhr<br>
+		<span style="color: #cc0033">Mittwoch: Ruhetag !!!</span></aside>
+		
+	  </div>
+
+	  <div>
+		<i class="bi bi-telephone-fill icon icon-phone"></i>
+		<div>TELEFON</div>
+		<aside>0611 - 71689770<br>
+		0172 - 6664846</aside>
+		
+	  </div>
+	</section>
+
+
+<!-- Ort -->
+<section id="ort">
+  <div class="ort-wrapper">
+    
+    <!-- linke Seite: Karte -->
+    <div class="ort-map">
+	  <iframe
+		src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2510.68453678429!2d8.218127776364406!3d50.08595057942622!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47bdbe6cc5681f1b%3A0x7e695a7c9354b8a8!2sHollerbornstra%C3%9Fe%2011%2C%2065197%20Wiesbaden!5e0!3m2!1sen!2sde!4v1702177612345!5m2!1sen!2sde"
+		width="100%"
+		height="320"
+		style="border:0"
+		allowfullscreen=""
+		loading="lazy"
+		referrerpolicy="no-referrer-when-downgrade">
+	  </iframe>
+    </div>
+
+    <!-- rechte Seite: Text -->
+    <div class="ort-text">
+      <h2>Wo wir sind</h2>
+
+      <p>
+        Hier finden Sie unsere leckeren Gerichte.<br>
+		Besuchen Sie uns in unserem gemütlichen Ambiente!</p><p>Gute Fahrt!
+      </p>
+
+    </div>
+
+  </div>
+</section>
+
+
+    <!-- Footer -->
+	<footer class="don-pachino-footer">
+	  <div class="footer-main-content">
+		
+		<div class="footer-col social-col">
+		  <h3 class="footer-title">SOCIAL</h3>
+		  <ul class="footer-list">
+			<li><a href="https://www.facebook.com/profile.php?id=100054442871476" target="_blank"><i class="fab fa-facebook-f"></i> Facebook</a></li>
+			<li><a href="https://www.instagram.com/pizzeriadonpachino/" target="_blank"><i class="fab fa-instagram"></i> Instagram</a></li>
+			<li><a href="https://www.tiktok.com/@pizzeriadonpachin" target="_blank"><i class="fab fa-tiktok"></i> TikTok</a></li>
+		  </ul>
+		</div>
+
+		<div class="footer-col links-col">
+		  <h3 class="footer-title">LINKS</h3>
+		  <ul class="footer-list">
+			<li><a href="https://wolt.com/de/deu/wiesbaden/restaurant/pizzeria-don-pachino-wiesbaden" target="_blank">Wolt</a></li>
+			<li><a href="https://lieferando.de/speisekarte/don-pachino-wiesbaden-1" target="_blank">Lieferando</a></li>
+			<li><a href="https://ubereats.com/de/store/pizzeria-don-pachino/D72CW6Y2Xompcap--PSIFA?diningMode=PICKUP
+pizzeriadonpachino@hotmail.com" target="_blank">Uber Eats</a></li>
+		  </ul>
+		</div>
+
+		<div class="footer-col">
+		  <h3 class="footer-title">RECHTLICHES</h3>
+		  <ul class="footer-list">
+			<!-- <li><a href="/impressum">Impressum</a></li> -->
+			
+			<li><a href="javascript:void(0)" onclick="openModal()">Impressum</a></li>
+
+			<div id="impressumModal" class="modal">
+			  <div class="modal-content">
+				<span class="close" onclick="closeModal()">&times;</span>
+				<h2>Impressum</h2>
+				<p style="margin-left: 15px"><strong>Don Pachino</strong><br>
+				Hollerbornstraße 11<br>
+				65197 Wiesbaden</p>
+				
+				<p style="margin-left: 15px"><strong>Vertretungsberechtigt:</strong><br>
+				Pio Senatore</p>
+				
+				<p style="margin-left: 15px"><strong>MwSt-Nummer:</strong><br>
+				4386934929</p>
+			  </div>
+			</div>			
+			
+			
+			
+			<li><a href="javascript:void(0)" onclick="openCookies()">Cookies</a></li>
+
+			<div id="cookiesModal" class="modal">
+			  <div class="modal-content">
+				<span class="close" onclick="closeCookies()">&times;</span>
+				<h2>Cookie-Richtlinie</h2>
+				<div class="modal-body">
+				  <h3>Was sind Cookies?</h3>
+				  <p>Cookies sind kleine Textdateien, die von Webseiten verwendet werden, um die Benutzererfahrung effizienter zu gestalten.</p>
+				  
+				  <h3>Notwendige Cookies</h3>
+				  <p>Diese Cookies sind für den Betrieb der Webseite zwingend erforderlich. Sie ermöglichen Grundfunktionen wie die Seitennavigation oder den Zugriff auf sichere Bereiche der Webseite. Ohne diese Cookies kann die Webseite nicht richtig funktionieren.</p>
+				  
+				  <h3>Drittanbieter-Cookies</h3>
+				  <p>Auf unserer Webseite nutzen wir Dienste von Drittanbietern wie <strong>Google Maps</strong>. Diese Anbieter können eigene Cookies setzen, um beispielsweise Ihren Standort zu speichern oder Ihr Nutzerverhalten zu analysieren, wenn Sie die Karte nutzen.</p>
+				  
+				  <h3>Verwaltung von Cookies</h3>
+				  <p>Sie können die Speicherung von Cookies in Ihren Browser-Einstellungen jederzeit deaktivieren oder bereits gesetzte Cookies löschen. Bitte beachten Sie, dass die Funktionalität unserer Webseite dadurch eingeschränkt sein kann.</p>
+				  
+				  <p>Weitere Informationen finden Sie in unserer Datenschutzerklärung.</p>
+				</div>
+			  </div>
+			</div>
+			
+			<li><a href="javascript:void(0)" onclick="openDSGVO()">Datenschutzerklärung</a></li>
+
+			<div id="dsgvoModal" class="modal">
+			  <div class="modal-content modal-lg">
+				<span class="close" onclick="closeDSGVO()">&times;</span>
+				<h2>Datenschutzerklärung</h2>
+				
+				<div class="modal-body">
+					<h3>1. Datenschutz auf einen Blick</h3>
+					<p><strong>Allgemeine Hinweise</strong><br>
+					Die folgenden Hinweise geben einen einfachen Überblick darüber, was mit Ihren personenbezogenen Daten passiert, wenn Sie diese Website besuchen.</p>
+
+					<h3>2. Hosting und Content Delivery Networks (CDN)</h3>
+					<p>Wir hosten die Inhalte unserer Website bei einem externen Anbieter (Hosteurope/Strato/IONOS). Die personenbezogenen Daten, die auf dieser Website erfasst werden, werden auf den Servern des Hosters gespeichert. Dies umfasst v.a. IP-Adressen, Meta- und Kommunikationsdaten.</p>
+
+					<h3>3. Allgemeine Hinweise und Pflichtinformationen</h3>
+					<p><strong>Datenschutz</strong><br>
+					Die Betreiber dieser Seiten nehmen den Schutz Ihrer persönlichen Daten sehr ernst. Wir behandeln Ihre personenbezogenen Daten vertraulich und entsprechend der gesetzlichen Datenschutzvorschriften sowie dieser Datenschutzerklärung.</p>
+					
+					<p><strong>Hinweis zur verantwortlichen Stelle</strong><br>
+					Die verantwortliche Stelle für die Datenverarbeitung auf dieser Website ist:<br><br>
+					<strong>Don Pachino</strong><br>
+					Pio Senatore<br>
+					Hollerbornstraße 11, 65197 Wiesbaden<br>
+					E-Mail: pizzeriadonpachino@hotmail.com</p>
+
+					<p><strong>Widerruf Ihrer Einwilligung zur Datenverarbeitung</strong><br>
+					Viele Datenverarbeitungsvorgänge sind nur mit Ihrer ausdrücklichen Einwilligung möglich. Sie können eine bereits erteilte Einwilligung jederzeit widerrufen. Dazu reicht eine formlose Mitteilung per E-Mail an uns.</p>
+
+					<p><strong>Beschwerderecht bei der zuständigen Aufsichtsbehörde</strong><br>
+					Im Falle datenschutzrechtlicher Verstöße steht dem Betroffenen ein Beschwerderecht bei der zuständigen Aufsichtsbehörde zu (Der Hessische Beauftragte für Datenschutz und Informationsfreiheit).</p>
+
+					<p><strong>Recht auf Datenübertragbarkeit</strong><br>
+					Sie haben das Recht, Daten, die wir auf Grundlage Ihrer Einwilligung oder in Erfüllung eines Vertrags automatisiert verarbeiten, an sich oder an einen Dritten in einem gängigen, maschinenlesbaren Format aushändigen zu lassen.</p>
+
+					<h3>4. Datenerfassung auf unserer Website</h3>
+					<p><strong>Server-Log-Dateien</strong><br>
+					Der Provider der Seiten erhebt und speichert automatisch Informationen in sogenannten Server-Log-Dateien, die Ihr Browser automatisch an uns übermittelt: Browsertyp, Betriebssystem, Referrer URL, Hostname des zugreifenden Rechners, Uhrzeit der Serveranfrage und IP-Adresse.</p>
+
+					<p><strong>SSL- bzw. TLS-Verschlüsselung</strong><br>
+					Diese Seite nutzt aus Sicherheitsgründen eine SSL-bzw. TLS-Verschlüsselung. Damit sind Daten, die Sie an uns übermitteln, für Dritte nicht mitlesbar.</p>
+
+					<h3>5. Plugins und Tools</h3>
+					<p><strong>Google Maps</strong><br>
+					Diese Seite nutzt den Kartendienst Google Maps. Zur Nutzung der Funktionen von Google Maps ist es notwendig, Ihre IP-Adresse zu speichern. Diese Informationen werden in der Regel an einen Server von Google in den USA übertragen.</p>
+
+					<p><strong>Google Web Fonts</strong><br>
+					Diese Seite nutzt zur einheitlichen Darstellung von Schriftarten Web Fonts von Google. Beim Aufruf einer Seite lädt Ihr Browser die benötigten Web Fonts in ihren Browsercache.</p>
+
+					<p><strong>Links zu Lieferdiensten & Social Media</strong><br>
+					Unsere Website enthält Links zu Wolt, Lieferando, Uber Eats sowie Facebook, Instagram und TikTok. Für die Datenverarbeitung auf diesen verlinkten Seiten sind ausschließlich deren Betreiber verantwortlich.</p>
+				</div>
+
+			  </div>
+			</div>	
+			
+			
+			
+			
+		  </ul>
+		</div>
+
+	  </div>
+
+	  <div class="footer-bottom-bar">
+		<div class="footer-copyright">
+		  Copyright © 2026 Pizzeria Don Pachino | Wiesbaden
+		</div>
+		<div class="footer-credit">
+		  by Don Pachino
+		</div>
+	  </div>
+	</footer>
+
+
+
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js" defer></script>
+	
+	<script>
+	
+	
+	document.addEventListener("DOMContentLoaded", function() {
+    // Prüfen, ob der Nutzer schon gewählt hat
+    if (!localStorage.getItem("cookieConsent")) {
+        document.getElementById("cookieBanner").style.display = "block";
+    }
+	});
+
+	function acceptCookies() {
+		localStorage.setItem("cookieConsent", "accepted");
+		document.getElementById("cookieBanner").style.display = "none";
+		// Hier könnten jetzt Google Maps / Tracking geladen werden
+	}
+
+	function rejectCookies() {
+		localStorage.setItem("cookieConsent", "rejected");
+		document.getElementById("cookieBanner").style.display = "none";
+	}
+	
+	
+      function openModal() {
+        var modal = document.getElementById("impressumModal");
+        if(modal) modal.style.display = "block";
+      }
+
+      function closeModal() {
+        var modal = document.getElementById("impressumModal");
+        if(modal) modal.style.display = "none";
+      }
+
+      // Schließen beim Klick außerhalb
+      window.addEventListener('click', function(event) {
+        var modal = document.getElementById("impressumModal");
+        if (event.target == modal) {
+          modal.style.display = "none";
+        }
+      });
+	  
+	  // Funktionen für Datenschutz
+		function openDSGVO() {
+			document.getElementById("dsgvoModal").style.display = "block";
+		}
+
+		function closeDSGVO() {
+			document.getElementById("dsgvoModal").style.display = "none";
+		}
+
+		// Schließt das Fenster auch, wenn man daneben klickt
+		window.onclick = function(event) {
+			let modal = document.getElementById("dsgvoModal");
+			let impressum = document.getElementById("impressumModal");
+			if (event.target == modal) modal.style.display = "none";
+			if (event.target == impressum) impressum.style.display = "none";
+		}
+	  
+	  
+	  function openCookies() {
+		  document.getElementById("cookiesModal").style.display = "block";
+		}
+
+		function closeCookies() {
+		  document.getElementById("cookiesModal").style.display = "none";
+		}
+
+		// Erweitere deine Klick-Funktion zum Schließen:
+		window.addEventListener('click', function(event) {
+		  const cModal = document.getElementById("cookiesModal");
+		  if (event.target == cModal) {
+			cModal.style.display = "none";
+		  }
+		});
+	  
+	  
+	  
+	  
+		document.querySelectorAll('.don-pachino-nav .nav-link').forEach(link => {
+			link.addEventListener('click', () => {
+				const navbarCollapse = document.querySelector('.navbar-collapse');
+				if (navbarCollapse.classList.contains('show')) {
+					const bsCollapse = new bootstrap.Collapse(navbarCollapse);
+					bsCollapse.hide();
+				}
+			});
+		});
+	  
+    </script>
+	
+	
+  </body>
+</html>

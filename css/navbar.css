@@ -1,0 +1,110 @@
+.don-pachino-nav {
+    background-color: #adb5a6 !important; 
+    border-bottom: 3px solid white !important; 
+    height: 80px !important; 
+    position: fixed !important;
+    top: 0 !important;
+    left: 0;
+    right: 0;
+    width: 100% !important;
+    z-index: 99999 !important;
+    display: flex !important;
+    align-items: center !important;
+    padding: 0 !important;
+	font-family: 'MarkPro', sans-serif;
+	font-weight: 700;
+	/* color: #ffffff !important; */
+}
+
+/* Das hier verhindert das "Kleiner-Werden" des Inhalts */
+.don-pachino-nav .container {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    height: 100% !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+.don-pachino-nav .logo-text {
+    font-family: 'MarkPro-Black', sans-serif; 
+    font-size: clamp(1.2rem, 4vw, 1.5rem);
+    color: #ffffff !important;
+    text-transform: uppercase;
+    margin: 0;
+	padding-left: 15px;
+}
+
+body {
+    padding-top: 80px !important;
+    margin: 0 !important;
+}
+@media (max-width: 991.98px) {
+    /* Navbar Grundgerüst und vertikale Zentrierung */
+    .don-pachino-nav { 
+        height: 70px !important; 
+    }
+
+    .don-pachino-nav .container, 
+    .don-pachino-nav .container-fluid {
+        display: flex !important;
+        align-items: center !important; /* Vertikale Zentrierung */
+        height: 100% !important;
+    }
+
+    /* Logo-Text mit Padding und vertikaler Ausrichtung */
+    .don-pachino-nav .logo-text {
+        padding-left: 15px !important;
+        margin: 0 !important;
+        display: flex !important;
+        align-items: center !important;
+        height: 100% !important;
+    }
+
+    /* Burger-Button: Ausrichtung und weiße Linien */
+    .navbar-toggler {
+        margin-left: auto !important;
+        border-color: rgba(255, 255, 255, 0.5) !important;
+    }
+
+    .navbar-toggler-icon {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+    }
+
+    /* Menü-Logik: Verstecken und Positionierung beim Aufklappen */
+    .navbar-collapse {
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background-color: #a8aca0; /* Dein Hintergrundton */
+        z-index: 1000;
+    }
+
+    .navbar-collapse:not(.show) {
+        display: none !important;
+    }
+
+    /* Styling der Listenpunkte im mobilen Menü */
+    .navbar-nav {
+        padding: 20px 0 !important;
+        text-align: center !important;
+    }
+
+    .don-pachino-nav .nav-link {
+        font-family: 'MarkPro-Black', sans-serif !important;
+        color: #ffffff !important;
+        text-transform: uppercase;
+        padding: 10px 0 !important;
+    }
+
+    /* Body Anpassung an die Navbar-Höhe */
+    body { 
+        padding-top: 70px !important; 
+    }
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}

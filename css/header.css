@@ -1,0 +1,119 @@
+/* Header-Layout */
+header {
+    height: 60vh;
+    min-height: 450px;
+    font-size: 1.8rem;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+    background: #000;
+	/* margin-top: 0 !important; */
+	/* padding-top: 0 !important; */
+}
+
+header > *:not(.header-bg) {
+    position: relative;
+    z-index: 1;
+}
+
+.header-bg-1,
+.header-bg-2,
+.header-bg-3 {
+    background-size: 125%;
+}
+
+@keyframes initialFadeIn {
+    0%   { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+.header-bg {
+    z-index: 0;
+    position: absolute;
+    inset: 0;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 125%; 
+    opacity: 0;
+    pointer-events: none;
+    animation:
+        initialFadeIn 2s ease-out forwards,
+        bgZoomOut 20s linear infinite,
+        bgFade    60s linear infinite;
+}
+
+.header-bg-1 {
+    background-image: url("../img/pizza_b.jpg");
+    animation: 
+        initialFadeIn 1.5s ease-out forwards, 
+        bgZoomOut 20s linear infinite,
+        fade1     30s linear infinite;
+}
+
+.header-bg-2 {
+    background-image: url("../img/spaghetti.jpg");
+    animation: bgZoomOut 30s linear infinite,
+               fade2     30s linear infinite;
+}
+
+.header-bg-3 {
+    background-image: url("../img/panuozzo.jpg");
+    animation: bgZoomOut 30s linear infinite,
+               fade3     30s linear infinite;
+}
+
+.header-bg::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+}
+
+@keyframes bgZoomOut {
+    0%   { background-size: 125%; }
+    100% { background-size: 105%; }
+} 
+
+/* ANPASSUNG FÜR MOBILGERÄTE UNTER 768PX */
+@media (max-width: 768px) {
+    header {
+        height: 40vh; 
+        min-height: 250px; 
+    }
+}
+
+/* ZUSÄTZLICHE ANPASSUNG UNTER 530PX */
+@media (max-width: 530px) {
+    header {
+        /* Reduziert die Höhe weiter, um das Querformat bei extremer Schmalheit zu halten */
+        height: 30vh; 
+        min-height: 180px; 
+    }
+}
+
+/* NEU: EXTREM-ANPASSUNG UNTER 410PX */
+@media (max-width: 410px) {
+    header {
+        /* Sehr flaches Verhältnis, um die Querformat-Optik zu erzwingen */
+        height: 25vh; 
+        min-height: 140px; 
+    }
+}
+
+/* Animationen */
+@keyframes fade1 {
+    0%         { opacity: 0; }
+    5%, 33%    { opacity: 1; }   
+    38%, 95%   { opacity: 0; }   
+    100%       { opacity: 0; }
+}
+@keyframes fade2 {
+    0%, 28%    { opacity: 0; }   
+    33%, 66%   { opacity: 1; }   
+    71%, 100%  { opacity: 0; }   
+}
+@keyframes fade3 {
+    0%, 61%    { opacity: 0; }   
+    66%, 95%   { opacity: 1; }   
+    100%       { opacity: 0; }   
+}
